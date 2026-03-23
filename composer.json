@@ -1,0 +1,17 @@
+{
+    "name": "mikeleman/vortex",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Mike Leman"
+        }
+    ],
+    "require": {
+        "symfony/http-foundation": "^8.0",
+        "symfony/var-dumper": "^8.0"
+    }
+}
